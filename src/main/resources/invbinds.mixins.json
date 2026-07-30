@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.invb.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SlotNumbersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

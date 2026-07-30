@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "invbinds",
+  "version": "${version}",
+  "name": "InvBinds",
+  "description": "Binds inventory slots to keys, uses their items, and returns them to the same slots.",
+  "authors": ["Phaze"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.invb.client.InvBindsClient"
+    ],
+    "modmenu": [
+      "dev.invb.client.InvBindsModMenu"
+    ]
+  },
+  "mixins": [
+    "invbinds.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "${minecraft_dependency}",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
