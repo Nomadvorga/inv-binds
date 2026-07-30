@@ -1,0 +1,21 @@
+{
+  "key.category.invb": "InvBinds",
+  "key.invb.use_slot_1": "Use inventory bind 1",
+  "key.invb.use_slot_2": "Use inventory bind 2",
+  "key.invb.use_slot_3": "Use inventory bind 3",
+  "key.invb.use_slot_4": "Use inventory bind 4",
+  "key.invb.use_slot_5": "Use inventory bind 5",
+  "key.invb.use_slot_6": "Use inventory bind 6",
+  "key.invb.use_slot_7": "Use inventory bind 7",
+  "key.invb.use_slot_8": "Use inventory bind 8",
+  "key.invb.use_slot_9": "Use inventory bind 9",
+  "key.invb.use_slot_10": "Use inventory bind 10",
+  "key.invb.open_settings": "Open InvBinds settings",
+  "screen.invb.title": "InvBinds settings",
+  "screen.invb.slot": "Inventory slot",
+  "screen.invb.keys_hint": "Keys are assigned in Options → Controls → Key Binds → InvBinds",
+  "screen.invb.slot_hint": "Supported slots: 9–45. Use -1 to disable a bind.",
+  "screen.invb.slot_numbers_on": "Show inventory slot numbers: ON",
+  "screen.invb.slot_numbers_off": "Show inventory slot numbers: OFF",
+  "screen.invb.done": "Done"
+}

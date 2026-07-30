@@ -1,0 +1,21 @@
+{
+  "key.category.invb": "InvBinds",
+  "key.invb.use_slot_1": "Использовать слот: бинд 1",
+  "key.invb.use_slot_2": "Использовать слот: бинд 2",
+  "key.invb.use_slot_3": "Использовать слот: бинд 3",
+  "key.invb.use_slot_4": "Использовать слот: бинд 4",
+  "key.invb.use_slot_5": "Использовать слот: бинд 5",
+  "key.invb.use_slot_6": "Использовать слот: бинд 6",
+  "key.invb.use_slot_7": "Использовать слот: бинд 7",
+  "key.invb.use_slot_8": "Использовать слот: бинд 8",
+  "key.invb.use_slot_9": "Использовать слот: бинд 9",
+  "key.invb.use_slot_10": "Использовать слот: бинд 10",
+  "key.invb.open_settings": "Открыть настройки InvBinds",
+  "screen.invb.title": "Настройки InvBinds",
+  "screen.invb.slot": "Слот инвентаря",
+  "screen.invb.keys_hint": "Клавиши назначаются: Настройки → Управление → Назначение клавиш → InvBinds",
+  "screen.invb.slot_hint": "Поддерживаются слоты 9–45. Значение -1 отключает бинд.",
+  "screen.invb.slot_numbers_on": "Показывать номера слотов: ВКЛ",
+  "screen.invb.slot_numbers_off": "Показывать номера слотов: ВЫКЛ",
+  "screen.invb.done": "Готово"
+}
